@@ -1109,3 +1109,105 @@ TypeError: ChatterboxTTS.from_pretrained() got multiple values for argument 'dev
 05:41:05 | INFO     | src.tts.tts | Chatterbox TTS shutdown
 05:41:05 | INFO     | src.memory.memory | Graphiti memory shutdown
 05:41:05 | INFO     | src.core.brain | VTuber Brain shutdown complete
+05:52:21 | INFO     | src.core.brain | Initializing VTuber Brain...
+05:52:25 | INFO     | src.tts.tts | Loading Chatterbox model: chatterbox-turbo on cuda
+05:52:26 | INFO     | httpx | HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+05:52:26 | INFO     | httpx | HTTP Request: HEAD https://huggingface.co/ResembleAI/chatterbox/resolve/main/ve.safetensors "HTTP/1.1 302 Found"
+05:52:45 | INFO     | httpx | HTTP Request: HEAD https://huggingface.co/ResembleAI/chatterbox/resolve/main/t3_cfg.safetensors "HTTP/1.1 302 Found"
+05:52:45 | WARNING  | huggingface_hub.utils._http | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+05:53:51 | INFO     | httpx | HTTP Request: HEAD https://huggingface.co/ResembleAI/chatterbox/resolve/main/s3gen.safetensors "HTTP/1.1 302 Found"
+05:54:07 | INFO     | httpx | HTTP Request: HEAD https://huggingface.co/ResembleAI/chatterbox/resolve/main/tokenizer.json "HTTP/1.1 307 Temporary Redirect"
+05:54:07 | INFO     | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/ResembleAI/chatterbox/5bb1f6ee58e50c3b8d408bc82a6d3740c2db6e18/tokenizer.json "HTTP/1.1 200 OK"
+05:54:07 | INFO     | httpx | HTTP Request: GET https://huggingface.co/api/resolve-cache/models/ResembleAI/chatterbox/5bb1f6ee58e50c3b8d408bc82a6d3740c2db6e18/tokenizer.json "HTTP/1.1 200 OK"
+05:54:07 | INFO     | httpx | HTTP Request: HEAD https://huggingface.co/ResembleAI/chatterbox/resolve/main/conds.pt "HTTP/1.1 302 Found"
+05:54:09 | ERROR    | src.tts.tts | Failed to initialize Chatterbox: Invalid device string: 'chatterbox-turbo'
+05:54:09 | ERROR    | root | Fatal error: Invalid device string: 'chatterbox-turbo'
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\src\tts\tts.py", line 180, in initialize
+    self._model = ChatterboxTTS.from_pretrained(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: ChatterboxTTS.from_pretrained() takes 2 positional arguments but 3 were given
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\src\tts\tts.py", line 200, in initialize
+    self._model = ChatterboxTTS.from_pretrained(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: ChatterboxTTS.from_pretrained() got multiple values for argument 'device'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\main.py", line 58, in main
+    await brain.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\core\brain.py", line 83, in initialize
+    await component.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\tts\tts.py", line 205, in initialize
+    self._model = ChatterboxTTS.from_pretrained(self.model_name)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Vtuber\ai-vtuber-core\.venv\Lib\site-packages\chatterbox\tts.py", line 180, in from_pretrained
+    return cls.from_local(Path(local_path).parent, device)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Vtuber\ai-vtuber-core\.venv\Lib\site-packages\chatterbox\tts.py", line 142, in from_local
+    ve.to(device).eval()
+    ^^^^^^^^^^^^^
+  File "C:\Vtuber\ai-vtuber-core\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1302, in to
+    device, dtype, non_blocking, convert_to_format = torch._C._nn._parse_to(
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Invalid device string: 'chatterbox-turbo'
+05:54:09 | INFO     | src.core.brain | Shutting down VTuber Brain...
+05:54:09 | INFO     | src.input.chat | Input manager stopped
+05:54:09 | INFO     | src.tts.tts | Chatterbox TTS shutdown
+05:54:09 | INFO     | src.memory.memory | Graphiti memory shutdown
+05:54:09 | INFO     | src.core.brain | VTuber Brain shutdown complete
+05:54:21 | INFO     | src.core.brain | Initializing VTuber Brain...
+05:54:25 | INFO     | src.tts.tts | Loading Chatterbox model: chatterbox-turbo on cuda
+05:54:25 | INFO     | httpx | HTTP Request: HEAD https://huggingface.co/ResembleAI/chatterbox/resolve/main/ve.safetensors "HTTP/1.1 302 Found"
+05:54:25 | WARNING  | huggingface_hub.utils._http | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+05:54:26 | INFO     | httpx | HTTP Request: HEAD https://huggingface.co/ResembleAI/chatterbox/resolve/main/t3_cfg.safetensors "HTTP/1.1 302 Found"
+05:54:26 | INFO     | httpx | HTTP Request: HEAD https://huggingface.co/ResembleAI/chatterbox/resolve/main/s3gen.safetensors "HTTP/1.1 302 Found"
+05:54:26 | INFO     | httpx | HTTP Request: HEAD https://huggingface.co/ResembleAI/chatterbox/resolve/main/tokenizer.json "HTTP/1.1 307 Temporary Redirect"
+05:54:26 | INFO     | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/ResembleAI/chatterbox/5bb1f6ee58e50c3b8d408bc82a6d3740c2db6e18/tokenizer.json "HTTP/1.1 200 OK"
+05:54:26 | INFO     | httpx | HTTP Request: HEAD https://huggingface.co/ResembleAI/chatterbox/resolve/main/conds.pt "HTTP/1.1 302 Found"
+05:54:26 | ERROR    | src.tts.tts | Failed to initialize Chatterbox: Invalid device string: 'chatterbox-turbo'
+05:54:26 | ERROR    | root | Fatal error: Invalid device string: 'chatterbox-turbo'
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\src\tts\tts.py", line 180, in initialize
+    self._model = ChatterboxTTS.from_pretrained(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: ChatterboxTTS.from_pretrained() takes 2 positional arguments but 3 were given
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\src\tts\tts.py", line 200, in initialize
+    self._model = ChatterboxTTS.from_pretrained(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: ChatterboxTTS.from_pretrained() got multiple values for argument 'device'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\main.py", line 58, in main
+    await brain.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\core\brain.py", line 83, in initialize
+    await component.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\tts\tts.py", line 205, in initialize
+    self._model = ChatterboxTTS.from_pretrained(self.model_name)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Vtuber\ai-vtuber-core\.venv\Lib\site-packages\chatterbox\tts.py", line 180, in from_pretrained
+    return cls.from_local(Path(local_path).parent, device)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Vtuber\ai-vtuber-core\.venv\Lib\site-packages\chatterbox\tts.py", line 142, in from_local
+    ve.to(device).eval()
+    ^^^^^^^^^^^^^
+  File "C:\Vtuber\ai-vtuber-core\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1302, in to
+    device, dtype, non_blocking, convert_to_format = torch._C._nn._parse_to(
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Invalid device string: 'chatterbox-turbo'
+05:54:26 | INFO     | src.core.brain | Shutting down VTuber Brain...
+05:54:26 | INFO     | src.input.chat | Input manager stopped
+05:54:26 | INFO     | src.tts.tts | Chatterbox TTS shutdown
+05:54:26 | INFO     | src.memory.memory | Graphiti memory shutdown
+05:54:26 | INFO     | src.core.brain | VTuber Brain shutdown complete

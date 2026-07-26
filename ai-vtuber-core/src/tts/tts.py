@@ -173,19 +173,37 @@ class ChatterboxTTS(TTSBackend):
 
             logger.info(f"Loading Chatterbox model: {self.model_name} on {self.device}")
             
-            # ChatterboxTTS.from_pretrained(model_name, device) - try different signatures
+            # ChatterboxTTS.from_pretrained has different signatures across versions
+            # Try different signatures in order of likelihood
             try:
-                # Try with device as keyword argument
+                # Most common: from_pretrained(model_name, device)
                 self._model = ChatterboxTTS.from_pretrained(
                     self.model_name,
-                    device=self.device
+                    self.device
                 )
             except TypeError as e:
-                if "takes 2 positional arguments but 3 were given" in str(e):
-                    # Try without device, then move to device
-                    logger.info("Trying without device parameter...")
-                    self._model = ChatterboxTTS.from_pretrained(self.model_name)
-                    self._model = self._model.to(self.device)
+                if "multiple values for argument 'device'" in str(e):
+                    # Try with keyword argument
+                    try:
+                        self._model = ChatterboxTTS.from_pretrained(
+                            self.model_name,
+                            device=self.device
+                        )
+                    except TypeError:
+                        # Fallback: load without device, then move
+                        logger.info("Loading model without device, then moving...")
+                        self._model = ChatterboxTTS.from_pretrained(self.model_name)
+                        self._model = self._model.to(self.device)
+                elif "takes 2 positional arguments but 3 were given" in str(e):
+                    # Try keyword argument
+                    try:
+                        self._model = ChatterboxTTS.from_pretrained(
+                            self.model_name,
+                            device=self.device
+                        )
+                    except TypeError:
+                        self._model = ChatterboxTTS.from_pretrained(self.model_name)
+                        self._model = self._model.to(self.device)
                 else:
                     raise
             
