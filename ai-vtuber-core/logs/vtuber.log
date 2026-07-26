@@ -525,3 +525,569 @@ ImportError: Cannot find embedder in graphiti_core.embedder and sentence-transfo
 01:26:11 | INFO     | src.core.brain | Response generated in 20.92s
 03:21:23 | INFO     | src.core.brain | Processing message from User: Как тебя зовут?
 03:21:34 | INFO     | src.core.brain | Response generated in 11.56s
+03:40:55 | INFO     | src.core.brain | Initializing VTuber Brain...
+03:40:55 | INFO     | src.tts.tts | Stub TTS initialized
+03:40:56 | WARNING  | src.memory.memory | Graphiti initialization failed, falling back to stub memory: Cannot find embedder in graphiti_core.embedder and sentence-transformers not available
+03:40:56 | INFO     | src.memory.memory | Using stub memory as fallback
+03:40:56 | INFO     | src.memory.memory | Memory manager initialized
+03:40:56 | INFO     | src.output.output | Audio player initialized
+03:40:56 | INFO     | src.output.output | Stdout output initialized
+03:40:56 | INFO     | src.output.output | Output manager initialized
+03:40:56 | INFO     | src.input.chat | Terminal chat source connected
+03:40:56 | INFO     | src.input.chat | Input manager started with 1 sources
+03:40:56 | INFO     | src.core.brain | VTuber Brain initialized successfully
+03:40:56 | INFO     | src.core.brain | Starting VTuber main loop...
+03:41:00 | INFO     | src.core.brain | Processing message from User: Привет
+03:41:12 | INFO     | src.core.brain | Response generated in 11.39s
+03:41:22 | INFO     | src.core.brain | Processing message from User: Расскажи о себе
+03:41:34 | INFO     | src.core.brain | Response generated in 12.72s
+03:41:45 | INFO     | src.core.brain | Processing message from User: Как тебя зовут?)
+03:41:56 | INFO     | src.core.brain | Response generated in 11.69s
+03:49:50 | INFO     | src.core.brain | Initializing VTuber Brain...
+03:49:50 | INFO     | src.tts.tts | Stub TTS initialized
+03:49:51 | WARNING  | src.memory.memory | Graphiti initialization failed, falling back to stub memory: Cannot find embedder in graphiti_core.embedder and sentence-transformers not available
+03:49:51 | INFO     | src.memory.memory | Using stub memory as fallback
+03:49:51 | INFO     | src.memory.memory | Memory manager initialized
+03:49:51 | INFO     | src.output.output | Audio player initialized
+03:49:51 | INFO     | src.output.output | Stdout output initialized
+03:49:51 | INFO     | src.output.output | Output manager initialized
+03:49:51 | INFO     | src.input.chat | Terminal chat source connected
+03:49:51 | INFO     | src.input.chat | Input manager started with 1 sources
+03:49:51 | INFO     | src.core.brain | VTuber Brain initialized successfully
+03:49:51 | INFO     | src.core.brain | Starting VTuber main loop...
+03:50:18 | INFO     | src.core.brain | Processing message from User: Привет. Ты не против, если я буду звать тебя зайко
+03:50:28 | INFO     | src.core.brain | Response generated in 10.03s
+03:51:14 | INFO     | src.core.brain | Initializing VTuber Brain...
+03:51:14 | INFO     | src.tts.tts | Stub TTS initialized
+03:51:19 | INFO     | src.memory.memory | Using sentence-transformers as embedder fallback
+03:51:19 | WARNING  | src.memory.memory | Graphiti initialization failed, falling back to stub memory: Can't instantiate abstract class LLMClient with abstract method _generate_response
+03:51:19 | INFO     | src.memory.memory | Using stub memory as fallback
+03:51:19 | INFO     | src.memory.memory | Memory manager initialized
+03:51:19 | INFO     | src.output.output | Audio player initialized
+03:51:19 | INFO     | src.output.output | Stdout output initialized
+03:51:19 | INFO     | src.output.output | Output manager initialized
+03:51:19 | INFO     | src.input.chat | Terminal chat source connected
+03:51:19 | INFO     | src.input.chat | Input manager started with 1 sources
+03:51:19 | INFO     | src.core.brain | VTuber Brain initialized successfully
+03:51:19 | INFO     | src.core.brain | Starting VTuber main loop...
+03:52:31 | INFO     | src.core.brain | Processing message from User: Привет
+03:52:37 | INFO     | src.core.brain | Response generated in 6.31s
+03:54:00 | INFO     | src.core.brain | Initializing VTuber Brain...
+03:54:00 | INFO     | src.tts.tts | Stub TTS initialized
+03:54:01 | WARNING  | src.memory.memory | Graphiti initialization failed, falling back to stub memory: Cannot find embedder in graphiti_core.embedder and sentence-transformers not available
+03:54:01 | INFO     | src.memory.memory | Using stub memory as fallback
+03:54:01 | INFO     | src.memory.memory | Memory manager initialized
+03:54:01 | INFO     | src.output.output | Audio player initialized
+03:54:01 | INFO     | src.output.output | Stdout output initialized
+03:54:01 | INFO     | src.output.output | Output manager initialized
+03:54:01 | INFO     | src.input.chat | Terminal chat source connected
+03:54:01 | INFO     | src.input.chat | Input manager started with 1 sources
+03:54:01 | INFO     | src.core.brain | VTuber Brain initialized successfully
+03:54:01 | INFO     | src.core.brain | Starting VTuber main loop...
+04:07:51 | INFO     | src.core.brain | Initializing VTuber Brain...
+04:07:51 | INFO     | src.tts.tts | Stub TTS initialized
+04:07:52 | WARNING  | src.memory.memory | Graphiti initialization failed, falling back to stub memory: Cannot find embedder in graphiti_core.embedder and sentence-transformers not available
+04:07:52 | INFO     | src.memory.memory | Using stub memory as fallback
+04:07:52 | INFO     | src.memory.memory | Memory manager initialized
+04:07:52 | INFO     | src.output.output | Audio player initialized
+04:07:52 | INFO     | src.output.output | Stdout output initialized
+04:07:52 | INFO     | src.output.output | Output manager initialized
+04:07:52 | INFO     | src.input.chat | Terminal chat source connected
+04:07:52 | INFO     | src.input.chat | Input manager started with 1 sources
+04:07:52 | INFO     | src.core.brain | VTuber Brain initialized successfully
+04:07:52 | INFO     | src.core.brain | Starting VTuber main loop...
+04:27:02 | INFO     | src.core.brain | Processing message from User: # 1. Install dependencies
+04:27:16 | INFO     | src.core.brain | Response generated in 14.07s
+04:27:26 | INFO     | src.core.brain | Processing message from User: pip install chatterbox-tts
+04:27:39 | INFO     | src.core.brain | Received signal 2, shutting down...
+04:27:39 | INFO     | src.core.brain | Shutting down VTuber Brain...
+04:27:39 | INFO     | src.core.brain | Shutting down VTuber Brain...
+04:27:39 | INFO     | src.input.chat | Terminal chat source disconnected
+04:27:39 | INFO     | src.input.chat | Terminal chat source disconnected
+04:27:39 | INFO     | src.input.chat | Input manager stopped
+04:27:39 | INFO     | src.input.chat | Input manager stopped
+04:27:39 | INFO     | src.tts.tts | Stub TTS shutdown
+04:27:39 | INFO     | src.memory.memory | Graphiti memory shutdown
+04:27:39 | INFO     | src.core.brain | VTuber Brain shutdown complete
+04:27:39 | INFO     | src.tts.tts | Stub TTS shutdown
+04:27:39 | INFO     | src.memory.memory | Graphiti memory shutdown
+04:27:39 | INFO     | src.core.brain | VTuber Brain shutdown complete
+04:27:40 | INFO     | src.core.brain | Received signal 2, shutting down...
+04:27:40 | INFO     | src.core.brain | Shutting down VTuber Brain...
+04:27:40 | INFO     | src.input.chat | Terminal chat source disconnected
+04:27:40 | INFO     | src.input.chat | Input manager stopped
+04:27:40 | INFO     | src.tts.tts | Stub TTS shutdown
+04:27:40 | INFO     | src.memory.memory | Graphiti memory shutdown
+04:27:40 | INFO     | src.core.brain | VTuber Brain shutdown complete
+04:43:10 | INFO     | src.core.brain | Initializing VTuber Brain...
+04:43:10 | INFO     | src.tts.tts | Stub TTS initialized
+04:43:11 | WARNING  | src.memory.memory | Graphiti initialization failed, falling back to stub memory: Cannot find embedder in graphiti_core.embedder and sentence-transformers not available
+04:43:11 | INFO     | src.memory.memory | Using stub memory as fallback
+04:43:11 | INFO     | src.memory.memory | Memory manager initialized
+04:43:11 | INFO     | src.output.output | Audio player initialized
+04:43:11 | INFO     | src.output.output | Stdout output initialized
+04:43:11 | INFO     | src.output.output | Output manager initialized
+04:43:11 | INFO     | src.input.chat | Terminal chat source connected
+04:43:11 | INFO     | src.input.chat | Input manager started with 1 sources
+04:43:11 | INFO     | src.core.brain | VTuber Brain initialized successfully
+04:43:11 | INFO     | src.core.brain | Starting VTuber main loop...
+04:43:18 | INFO     | src.core.brain | Processing message from User: Привет
+04:43:27 | INFO     | src.core.brain | Response generated in 9.46s
+04:44:02 | INFO     | src.core.brain | Processing message from User: Как тебя зовут?
+04:44:09 | INFO     | src.core.brain | Response generated in 7.20s
+04:46:41 | INFO     | src.core.brain | Initializing VTuber Brain...
+04:46:41 | INFO     | src.tts.tts | Stub TTS initialized
+04:46:41 | WARNING  | src.memory.memory | Graphiti initialization failed, falling back to stub memory: Cannot find embedder in graphiti_core.embedder and sentence-transformers not available
+04:46:41 | INFO     | src.memory.memory | Using stub memory as fallback
+04:46:41 | INFO     | src.memory.memory | Memory manager initialized
+04:46:41 | INFO     | src.output.output | Audio player initialized
+04:46:41 | INFO     | src.output.output | Stdout output initialized
+04:46:41 | INFO     | src.output.output | Output manager initialized
+04:46:41 | INFO     | src.input.chat | Terminal chat source connected
+04:46:41 | INFO     | src.input.chat | Input manager started with 1 sources
+04:46:41 | INFO     | src.core.brain | VTuber Brain initialized successfully
+04:46:41 | INFO     | src.core.brain | Starting VTuber main loop...
+04:46:47 | INFO     | src.core.brain | Processing message from User: Привет
+04:46:52 | INFO     | src.core.brain | Response generated in 4.75s
+04:48:52 | INFO     | src.core.brain | Initializing VTuber Brain...
+04:48:52 | INFO     | src.tts.tts | Stub TTS initialized
+04:48:53 | WARNING  | src.memory.memory | Graphiti initialization failed, falling back to stub memory: Cannot find embedder in graphiti_core.embedder and sentence-transformers not available
+04:48:53 | INFO     | src.memory.memory | Using stub memory as fallback
+04:48:53 | INFO     | src.memory.memory | Memory manager initialized
+04:48:53 | INFO     | src.output.output | Audio player initialized
+04:48:53 | INFO     | src.output.output | Stdout output initialized
+04:48:53 | INFO     | src.output.output | Output manager initialized
+04:48:53 | INFO     | src.input.chat | Terminal chat source connected
+04:48:53 | INFO     | src.input.chat | Input manager started with 1 sources
+04:48:53 | INFO     | src.core.brain | VTuber Brain initialized successfully
+04:48:53 | INFO     | src.core.brain | Starting VTuber main loop...
+04:49:06 | INFO     | src.core.brain | Processing message from User: Привет
+04:49:12 | INFO     | src.core.brain | Response generated in 6.09s
+04:50:38 | INFO     | src.core.brain | Initializing VTuber Brain...
+04:50:38 | INFO     | src.tts.tts | Stub TTS initialized
+04:50:39 | WARNING  | src.memory.memory | Graphiti initialization failed, falling back to stub memory: Cannot find embedder in graphiti_core.embedder and sentence-transformers not available
+04:50:39 | INFO     | src.memory.memory | Using stub memory as fallback
+04:50:39 | INFO     | src.memory.memory | Memory manager initialized
+04:50:39 | INFO     | src.output.output | Audio player initialized
+04:50:39 | INFO     | src.output.output | Stdout output initialized
+04:50:39 | INFO     | src.output.output | Output manager initialized
+04:50:39 | INFO     | src.input.chat | Terminal chat source connected
+04:50:39 | INFO     | src.input.chat | Input manager started with 1 sources
+04:50:39 | INFO     | src.core.brain | VTuber Brain initialized successfully
+04:50:39 | INFO     | src.core.brain | Starting VTuber main loop...
+04:50:45 | INFO     | src.core.brain | Processing message from User: Привет
+04:50:52 | INFO     | src.core.brain | Response generated in 7.00s
+04:51:34 | INFO     | src.core.brain | Initializing VTuber Brain...
+04:51:34 | INFO     | src.tts.tts | Stub TTS initialized
+04:51:34 | WARNING  | src.memory.memory | Graphiti initialization failed, falling back to stub memory: Cannot find embedder in graphiti_core.embedder and sentence-transformers not available
+04:51:34 | INFO     | src.memory.memory | Using stub memory as fallback
+04:51:34 | INFO     | src.memory.memory | Memory manager initialized
+04:51:34 | INFO     | src.output.output | Audio player initialized
+04:51:34 | INFO     | src.output.output | Stdout output initialized
+04:51:34 | INFO     | src.output.output | Output manager initialized
+04:51:34 | INFO     | src.input.chat | Terminal chat source connected
+04:51:34 | INFO     | src.input.chat | Input manager started with 1 sources
+04:51:34 | INFO     | src.core.brain | VTuber Brain initialized successfully
+04:51:34 | INFO     | src.core.brain | Starting VTuber main loop...
+04:51:40 | INFO     | src.core.brain | Processing message from User: Привет
+04:51:43 | INFO     | src.core.brain | Response generated in 2.80s
+04:53:00 | INFO     | src.core.brain | Initializing VTuber Brain...
+04:53:00 | ERROR    | src.tts.tts | Chatterbox not installed. Install with: pip install chatterbox-tts
+04:53:00 | ERROR    | root | Fatal error: No module named 'torch'
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\main.py", line 58, in main
+    await brain.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\core\brain.py", line 83, in initialize
+    await component.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\tts\tts.py", line 171, in initialize
+    import torch
+ModuleNotFoundError: No module named 'torch'
+04:53:00 | INFO     | src.core.brain | Shutting down VTuber Brain...
+04:53:00 | INFO     | src.input.chat | Input manager stopped
+04:53:00 | INFO     | src.tts.tts | Chatterbox TTS shutdown
+04:53:00 | INFO     | src.memory.memory | Graphiti memory shutdown
+04:53:00 | INFO     | src.core.brain | VTuber Brain shutdown complete
+04:53:27 | INFO     | src.core.brain | Initializing VTuber Brain...
+04:53:27 | ERROR    | src.tts.tts | Chatterbox not installed. Install with: pip install chatterbox-tts
+04:53:27 | ERROR    | root | Fatal error: No module named 'torch'
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\main.py", line 58, in main
+    await brain.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\core\brain.py", line 83, in initialize
+    await component.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\tts\tts.py", line 171, in initialize
+    import torch
+ModuleNotFoundError: No module named 'torch'
+04:53:27 | INFO     | src.core.brain | Shutting down VTuber Brain...
+04:53:27 | INFO     | src.input.chat | Input manager stopped
+04:53:27 | INFO     | src.tts.tts | Chatterbox TTS shutdown
+04:53:27 | INFO     | src.memory.memory | Graphiti memory shutdown
+04:53:27 | INFO     | src.core.brain | VTuber Brain shutdown complete
+04:53:55 | INFO     | src.core.brain | Initializing VTuber Brain...
+04:53:55 | ERROR    | src.tts.tts | Chatterbox not installed. Install with: pip install chatterbox-tts
+04:53:55 | ERROR    | root | Fatal error: No module named 'torch'
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\main.py", line 58, in main
+    await brain.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\core\brain.py", line 83, in initialize
+    await component.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\tts\tts.py", line 171, in initialize
+    import torch
+ModuleNotFoundError: No module named 'torch'
+04:53:55 | INFO     | src.core.brain | Shutting down VTuber Brain...
+04:53:55 | INFO     | src.input.chat | Input manager stopped
+04:53:55 | INFO     | src.tts.tts | Chatterbox TTS shutdown
+04:53:55 | INFO     | src.memory.memory | Graphiti memory shutdown
+04:53:55 | INFO     | src.core.brain | VTuber Brain shutdown complete
+04:54:15 | INFO     | src.core.brain | Initializing VTuber Brain...
+04:54:15 | ERROR    | src.tts.tts | Chatterbox not installed. Install with: pip install chatterbox-tts
+04:54:15 | ERROR    | root | Fatal error: No module named 'torch'
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\main.py", line 58, in main
+    await brain.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\core\brain.py", line 83, in initialize
+    await component.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\tts\tts.py", line 171, in initialize
+    import torch
+ModuleNotFoundError: No module named 'torch'
+04:54:15 | INFO     | src.core.brain | Shutting down VTuber Brain...
+04:54:15 | INFO     | src.input.chat | Input manager stopped
+04:54:15 | INFO     | src.tts.tts | Chatterbox TTS shutdown
+04:54:15 | INFO     | src.memory.memory | Graphiti memory shutdown
+04:54:15 | INFO     | src.core.brain | VTuber Brain shutdown complete
+04:54:31 | INFO     | src.core.brain | Initializing VTuber Brain...
+04:54:37 | INFO     | src.tts.tts | Loading Chatterbox model: chatterbox-turbo on cuda
+04:54:37 | ERROR    | src.tts.tts | Failed to initialize Chatterbox: ChatterboxTTS.from_pretrained() got multiple values for argument 'device'
+04:54:37 | ERROR    | root | Fatal error: ChatterboxTTS.from_pretrained() got multiple values for argument 'device'
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\main.py", line 58, in main
+    await brain.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\core\brain.py", line 83, in initialize
+    await component.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\tts\tts.py", line 175, in initialize
+    self._model = ChatterboxTTS.from_pretrained(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: ChatterboxTTS.from_pretrained() got multiple values for argument 'device'
+04:54:37 | INFO     | src.core.brain | Shutting down VTuber Brain...
+04:54:37 | INFO     | src.input.chat | Input manager stopped
+04:54:37 | INFO     | src.tts.tts | Chatterbox TTS shutdown
+04:54:37 | INFO     | src.memory.memory | Graphiti memory shutdown
+04:54:37 | INFO     | src.core.brain | VTuber Brain shutdown complete
+04:58:15 | INFO     | src.core.brain | Initializing VTuber Brain...
+04:58:19 | INFO     | src.tts.tts | Loading Chatterbox model: chatterbox-turbo on cuda
+04:58:19 | ERROR    | src.tts.tts | Failed to initialize Chatterbox: ChatterboxTTS.from_pretrained() got an unexpected keyword argument 'map_location'
+04:58:19 | ERROR    | root | Fatal error: ChatterboxTTS.from_pretrained() got an unexpected keyword argument 'map_location'
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\src\tts\tts.py", line 179, in initialize
+    self._model = ChatterboxTTS.from_pretrained(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: ChatterboxTTS.from_pretrained() got multiple values for argument 'device'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\src\tts\tts.py", line 187, in initialize
+    self._model = ChatterboxTTS.from_pretrained(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: ChatterboxTTS.from_pretrained() takes 2 positional arguments but 3 were given
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\main.py", line 58, in main
+    await brain.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\core\brain.py", line 83, in initialize
+    await component.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\tts\tts.py", line 193, in initialize
+    self._model = ChatterboxTTS.from_pretrained(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: ChatterboxTTS.from_pretrained() got an unexpected keyword argument 'map_location'
+04:58:19 | INFO     | src.core.brain | Shutting down VTuber Brain...
+04:58:19 | INFO     | src.input.chat | Input manager stopped
+04:58:19 | INFO     | src.tts.tts | Chatterbox TTS shutdown
+04:58:19 | INFO     | src.memory.memory | Graphiti memory shutdown
+04:58:19 | INFO     | src.core.brain | VTuber Brain shutdown complete
+05:00:59 | INFO     | src.core.brain | Initializing VTuber Brain...
+05:00:59 | ERROR    | src.tts.tts | Chatterbox not installed. Install with: pip install chatterbox-tts
+05:00:59 | ERROR    | root | Fatal error: No module named 'torch'
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\main.py", line 58, in main
+    await brain.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\core\brain.py", line 83, in initialize
+    await component.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\tts\tts.py", line 171, in initialize
+    import torch
+ModuleNotFoundError: No module named 'torch'
+05:00:59 | INFO     | src.core.brain | Shutting down VTuber Brain...
+05:00:59 | INFO     | src.input.chat | Input manager stopped
+05:00:59 | INFO     | src.tts.tts | Chatterbox TTS shutdown
+05:00:59 | INFO     | src.memory.memory | Graphiti memory shutdown
+05:00:59 | INFO     | src.core.brain | VTuber Brain shutdown complete
+05:01:17 | INFO     | src.core.brain | Initializing VTuber Brain...
+05:01:21 | INFO     | src.tts.tts | Loading Chatterbox model: chatterbox-turbo on cuda
+05:01:21 | ERROR    | src.tts.tts | Failed to initialize Chatterbox: ChatterboxTTS.from_pretrained() takes 2 positional arguments but 3 were given
+05:01:21 | ERROR    | root | Fatal error: ChatterboxTTS.from_pretrained() takes 2 positional arguments but 3 were given
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\main.py", line 58, in main
+    await brain.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\core\brain.py", line 83, in initialize
+    await component.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\tts\tts.py", line 177, in initialize
+    self._model = ChatterboxTTS.from_pretrained(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: ChatterboxTTS.from_pretrained() takes 2 positional arguments but 3 were given
+05:01:21 | INFO     | src.core.brain | Shutting down VTuber Brain...
+05:01:21 | INFO     | src.input.chat | Input manager stopped
+05:01:21 | INFO     | src.tts.tts | Chatterbox TTS shutdown
+05:01:21 | INFO     | src.memory.memory | Graphiti memory shutdown
+05:01:21 | INFO     | src.core.brain | VTuber Brain shutdown complete
+05:01:30 | INFO     | src.core.brain | Initializing VTuber Brain...
+05:01:30 | ERROR    | src.tts.tts | Chatterbox not installed. Install with: pip install chatterbox-tts
+05:01:30 | ERROR    | root | Fatal error: No module named 'torch'
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\main.py", line 58, in main
+    await brain.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\core\brain.py", line 83, in initialize
+    await component.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\tts\tts.py", line 171, in initialize
+    import torch
+ModuleNotFoundError: No module named 'torch'
+05:01:30 | INFO     | src.core.brain | Shutting down VTuber Brain...
+05:01:30 | INFO     | src.input.chat | Input manager stopped
+05:01:30 | INFO     | src.tts.tts | Chatterbox TTS shutdown
+05:01:30 | INFO     | src.memory.memory | Graphiti memory shutdown
+05:01:30 | INFO     | src.core.brain | VTuber Brain shutdown complete
+05:01:49 | INFO     | src.core.brain | Initializing VTuber Brain...
+05:01:53 | INFO     | src.tts.tts | Loading Chatterbox model: chatterbox-turbo on cuda
+05:01:53 | ERROR    | src.tts.tts | Failed to initialize Chatterbox: ChatterboxTTS.from_pretrained() takes 2 positional arguments but 3 were given
+05:01:53 | ERROR    | root | Fatal error: ChatterboxTTS.from_pretrained() takes 2 positional arguments but 3 were given
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\main.py", line 58, in main
+    await brain.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\core\brain.py", line 83, in initialize
+    await component.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\tts\tts.py", line 177, in initialize
+    self._model = ChatterboxTTS.from_pretrained(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: ChatterboxTTS.from_pretrained() takes 2 positional arguments but 3 were given
+05:01:53 | INFO     | src.core.brain | Shutting down VTuber Brain...
+05:01:53 | INFO     | src.input.chat | Input manager stopped
+05:01:53 | INFO     | src.tts.tts | Chatterbox TTS shutdown
+05:01:53 | INFO     | src.memory.memory | Graphiti memory shutdown
+05:01:53 | INFO     | src.core.brain | VTuber Brain shutdown complete
+05:04:28 | INFO     | src.core.brain | Initializing VTuber Brain...
+05:04:28 | ERROR    | src.tts.tts | Chatterbox not installed. Install with: pip install chatterbox-tts
+05:04:28 | ERROR    | root | Fatal error: No module named 'torch'
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\main.py", line 58, in main
+    await brain.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\core\brain.py", line 83, in initialize
+    await component.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\tts\tts.py", line 171, in initialize
+    import torch
+ModuleNotFoundError: No module named 'torch'
+05:04:28 | INFO     | src.core.brain | Shutting down VTuber Brain...
+05:04:28 | INFO     | src.input.chat | Input manager stopped
+05:04:28 | INFO     | src.tts.tts | Chatterbox TTS shutdown
+05:04:28 | INFO     | src.memory.memory | Graphiti memory shutdown
+05:04:28 | INFO     | src.core.brain | VTuber Brain shutdown complete
+05:04:57 | INFO     | src.core.brain | Initializing VTuber Brain...
+05:05:00 | INFO     | src.tts.tts | Loading Chatterbox model: chatterbox-turbo on cuda
+05:05:00 | ERROR    | src.tts.tts | Failed to initialize Chatterbox: ChatterboxTTS.from_pretrained() got multiple values for argument 'device'
+05:05:00 | ERROR    | root | Fatal error: ChatterboxTTS.from_pretrained() got multiple values for argument 'device'
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\main.py", line 58, in main
+    await brain.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\core\brain.py", line 83, in initialize
+    await component.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\tts\tts.py", line 177, in initialize
+    self._model = ChatterboxTTS.from_pretrained(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: ChatterboxTTS.from_pretrained() got multiple values for argument 'device'
+05:05:00 | INFO     | src.core.brain | Shutting down VTuber Brain...
+05:05:00 | INFO     | src.input.chat | Input manager stopped
+05:05:00 | INFO     | src.tts.tts | Chatterbox TTS shutdown
+05:05:00 | INFO     | src.memory.memory | Graphiti memory shutdown
+05:05:00 | INFO     | src.core.brain | VTuber Brain shutdown complete
+05:07:02 | INFO     | src.core.brain | Initializing VTuber Brain...
+05:07:02 | ERROR    | src.tts.tts | Chatterbox not installed. Install with: pip install chatterbox-tts
+05:07:02 | ERROR    | root | Fatal error: No module named 'torch'
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\main.py", line 58, in main
+    await brain.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\core\brain.py", line 83, in initialize
+    await component.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\tts\tts.py", line 171, in initialize
+    import torch
+ModuleNotFoundError: No module named 'torch'
+05:07:02 | INFO     | src.core.brain | Shutting down VTuber Brain...
+05:07:02 | INFO     | src.input.chat | Input manager stopped
+05:07:02 | INFO     | src.tts.tts | Chatterbox TTS shutdown
+05:07:02 | INFO     | src.memory.memory | Graphiti memory shutdown
+05:07:02 | INFO     | src.core.brain | VTuber Brain shutdown complete
+05:07:38 | INFO     | src.core.brain | Initializing VTuber Brain...
+05:07:42 | INFO     | src.tts.tts | Loading Chatterbox model: chatterbox-turbo on cuda
+05:07:42 | ERROR    | src.tts.tts | Failed to initialize Chatterbox: ChatterboxTTS.from_pretrained() takes 2 positional arguments but 3 were given
+05:07:42 | ERROR    | root | Fatal error: ChatterboxTTS.from_pretrained() takes 2 positional arguments but 3 were given
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\main.py", line 58, in main
+    await brain.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\core\brain.py", line 83, in initialize
+    await component.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\tts\tts.py", line 177, in initialize
+    self._model = ChatterboxTTS.from_pretrained(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: ChatterboxTTS.from_pretrained() takes 2 positional arguments but 3 were given
+05:07:42 | INFO     | src.core.brain | Shutting down VTuber Brain...
+05:07:42 | INFO     | src.input.chat | Input manager stopped
+05:07:42 | INFO     | src.tts.tts | Chatterbox TTS shutdown
+05:07:42 | INFO     | src.memory.memory | Graphiti memory shutdown
+05:07:42 | INFO     | src.core.brain | VTuber Brain shutdown complete
+05:08:01 | INFO     | src.core.brain | Initializing VTuber Brain...
+05:08:01 | ERROR    | src.tts.tts | Chatterbox not installed. Install with: pip install chatterbox-tts
+05:08:01 | ERROR    | root | Fatal error: No module named 'torch'
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\main.py", line 58, in main
+    await brain.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\core\brain.py", line 83, in initialize
+    await component.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\tts\tts.py", line 171, in initialize
+    import torch
+ModuleNotFoundError: No module named 'torch'
+05:08:01 | INFO     | src.core.brain | Shutting down VTuber Brain...
+05:08:01 | INFO     | src.input.chat | Input manager stopped
+05:08:01 | INFO     | src.tts.tts | Chatterbox TTS shutdown
+05:08:01 | INFO     | src.memory.memory | Graphiti memory shutdown
+05:08:01 | INFO     | src.core.brain | VTuber Brain shutdown complete
+05:08:57 | INFO     | src.core.brain | Initializing VTuber Brain...
+05:08:57 | ERROR    | src.tts.tts | Chatterbox not installed. Install with: pip install chatterbox-tts
+05:08:57 | ERROR    | root | Fatal error: No module named 'torch'
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\main.py", line 58, in main
+    await brain.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\core\brain.py", line 83, in initialize
+    await component.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\tts\tts.py", line 171, in initialize
+    import torch
+ModuleNotFoundError: No module named 'torch'
+05:08:57 | INFO     | src.core.brain | Shutting down VTuber Brain...
+05:08:57 | INFO     | src.input.chat | Input manager stopped
+05:08:57 | INFO     | src.tts.tts | Chatterbox TTS shutdown
+05:08:57 | INFO     | src.memory.memory | Graphiti memory shutdown
+05:08:57 | INFO     | src.core.brain | VTuber Brain shutdown complete
+05:09:14 | INFO     | src.core.brain | Initializing VTuber Brain...
+05:09:18 | INFO     | src.tts.tts | Loading Chatterbox model: chatterbox-turbo on cuda
+05:09:18 | ERROR    | src.tts.tts | Failed to initialize Chatterbox: ChatterboxTTS.from_pretrained() takes 2 positional arguments but 3 were given
+05:09:18 | ERROR    | root | Fatal error: ChatterboxTTS.from_pretrained() takes 2 positional arguments but 3 were given
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\main.py", line 58, in main
+    await brain.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\core\brain.py", line 83, in initialize
+    await component.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\tts\tts.py", line 177, in initialize
+    self._model = ChatterboxTTS.from_pretrained(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: ChatterboxTTS.from_pretrained() takes 2 positional arguments but 3 were given
+05:09:18 | INFO     | src.core.brain | Shutting down VTuber Brain...
+05:09:18 | INFO     | src.input.chat | Input manager stopped
+05:09:18 | INFO     | src.tts.tts | Chatterbox TTS shutdown
+05:09:18 | INFO     | src.memory.memory | Graphiti memory shutdown
+05:09:18 | INFO     | src.core.brain | VTuber Brain shutdown complete
+05:09:58 | INFO     | src.core.brain | Initializing VTuber Brain...
+05:09:58 | ERROR    | src.tts.tts | Chatterbox not installed. Install with: pip install chatterbox-tts
+05:09:58 | ERROR    | root | Fatal error: No module named 'torch'
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\main.py", line 58, in main
+    await brain.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\core\brain.py", line 83, in initialize
+    await component.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\tts\tts.py", line 171, in initialize
+    import torch
+ModuleNotFoundError: No module named 'torch'
+05:09:58 | INFO     | src.core.brain | Shutting down VTuber Brain...
+05:09:58 | INFO     | src.input.chat | Input manager stopped
+05:09:58 | INFO     | src.tts.tts | Chatterbox TTS shutdown
+05:09:58 | INFO     | src.memory.memory | Graphiti memory shutdown
+05:09:58 | INFO     | src.core.brain | VTuber Brain shutdown complete
+05:20:00 | INFO     | src.core.brain | Initializing VTuber Brain...
+05:20:00 | ERROR    | src.tts.tts | Chatterbox not installed. Install with: pip install chatterbox-tts
+05:20:00 | ERROR    | root | Fatal error: No module named 'torch'
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\main.py", line 58, in main
+    await brain.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\core\brain.py", line 83, in initialize
+    await component.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\tts\tts.py", line 171, in initialize
+    import torch
+ModuleNotFoundError: No module named 'torch'
+05:20:00 | INFO     | src.core.brain | Shutting down VTuber Brain...
+05:20:00 | INFO     | src.input.chat | Input manager stopped
+05:20:00 | INFO     | src.tts.tts | Chatterbox TTS shutdown
+05:20:00 | INFO     | src.memory.memory | Graphiti memory shutdown
+05:20:00 | INFO     | src.core.brain | VTuber Brain shutdown complete
+05:21:15 | INFO     | src.core.brain | Initializing VTuber Brain...
+05:21:15 | ERROR    | src.tts.tts | Chatterbox not installed. Install with: pip install chatterbox-tts
+05:21:15 | ERROR    | root | Fatal error: No module named 'torch'
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\main.py", line 58, in main
+    await brain.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\core\brain.py", line 83, in initialize
+    await component.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\tts\tts.py", line 171, in initialize
+    import torch
+ModuleNotFoundError: No module named 'torch'
+05:21:15 | INFO     | src.core.brain | Shutting down VTuber Brain...
+05:21:15 | INFO     | src.input.chat | Input manager stopped
+05:21:15 | INFO     | src.tts.tts | Chatterbox TTS shutdown
+05:21:15 | INFO     | src.memory.memory | Graphiti memory shutdown
+05:21:15 | INFO     | src.core.brain | VTuber Brain shutdown complete
+05:30:18 | INFO     | src.core.brain | Initializing VTuber Brain...
+05:30:18 | ERROR    | src.tts.tts | Chatterbox not installed. Install with: pip install chatterbox-tts
+05:30:18 | ERROR    | root | Fatal error: No module named 'torch'
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\main.py", line 58, in main
+    await brain.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\core\brain.py", line 83, in initialize
+    await component.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\tts\tts.py", line 171, in initialize
+    import torch
+ModuleNotFoundError: No module named 'torch'
+05:30:18 | INFO     | src.core.brain | Shutting down VTuber Brain...
+05:30:18 | INFO     | src.input.chat | Input manager stopped
+05:30:18 | INFO     | src.tts.tts | Chatterbox TTS shutdown
+05:30:18 | INFO     | src.memory.memory | Graphiti memory shutdown
+05:30:18 | INFO     | src.core.brain | VTuber Brain shutdown complete
+05:32:10 | INFO     | src.core.brain | Initializing VTuber Brain...
+05:32:10 | ERROR    | src.tts.tts | Chatterbox not installed. Install with: pip install chatterbox-tts
+05:32:10 | ERROR    | root | Fatal error: No module named 'torch'
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\main.py", line 58, in main
+    await brain.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\core\brain.py", line 83, in initialize
+    await component.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\tts\tts.py", line 171, in initialize
+    import torch
+ModuleNotFoundError: No module named 'torch'
+05:32:10 | INFO     | src.core.brain | Shutting down VTuber Brain...
+05:32:10 | INFO     | src.input.chat | Input manager stopped
+05:32:10 | INFO     | src.tts.tts | Chatterbox TTS shutdown
+05:32:10 | INFO     | src.memory.memory | Graphiti memory shutdown
+05:32:10 | INFO     | src.core.brain | VTuber Brain shutdown complete
+05:36:23 | INFO     | src.core.brain | Initializing VTuber Brain...
+05:36:34 | INFO     | src.tts.tts | Loading Chatterbox model: chatterbox-turbo on cuda
+05:36:34 | ERROR    | src.tts.tts | Failed to initialize Chatterbox: ChatterboxTTS.from_pretrained() got multiple values for argument 'device'
+05:36:34 | ERROR    | root | Fatal error: ChatterboxTTS.from_pretrained() got multiple values for argument 'device'
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\main.py", line 58, in main
+    await brain.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\core\brain.py", line 83, in initialize
+    await component.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\tts\tts.py", line 179, in initialize
+    self._model = ChatterboxTTS.from_pretrained(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: ChatterboxTTS.from_pretrained() got multiple values for argument 'device'
+05:36:34 | INFO     | src.core.brain | Shutting down VTuber Brain...
+05:36:34 | INFO     | src.input.chat | Input manager stopped
+05:36:34 | INFO     | src.tts.tts | Chatterbox TTS shutdown
+05:36:34 | INFO     | src.memory.memory | Graphiti memory shutdown
+05:36:34 | INFO     | src.core.brain | VTuber Brain shutdown complete

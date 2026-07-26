@@ -26,7 +26,7 @@ class LLMConfig(BaseModel):
 
 
 class TTSConfig(BaseModel):
-    backend: str = "stub"  # chatterbox, chatterbox-turbo, stub
+    backend: str = "chatterbox-turbo"  # chatterbox, chatterbox-turbo, stub
     model: str = "chatterbox-turbo"
     device: str = "cuda"
     voice_reference: str = "config/voice_ref.wav"

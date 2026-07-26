@@ -15,12 +15,15 @@ websockets>=12.0
 sounddevice>=0.4.6
 numpy>=1.24
 
+# PyTorch with CUDA 12.1 for RTX 4080 Super
+torch>=2.3.0 --index-url https://download.pytorch.org/whl/cu121
+
 # LLM Backends (choose one)
-# ollama>=0.3.0          # For local Ollama
+ollama>=0.3.0          # For local Ollama
 # openai>=1.0.0          # For OpenAI-compatible APIs
 
 # TTS Backends (Phase 2+)
-# chatterbox-tts>=0.1.0  # Resemble AI Chatterbox (MIT)
+chatterbox-tts>=0.1.0  # Resemble AI Chatterbox (MIT)
 
 # Memory Backends (Phase 2+)
 graphiti-core>=0.1.0   # Temporal knowledge graph

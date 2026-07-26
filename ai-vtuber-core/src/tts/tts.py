@@ -7,7 +7,7 @@ import wave
 from abc import ABC, abstractmethod
 from dataclasses import dataclass
 from pathlib import Path
-from typing import AsyncGenerator, Optional
+from typing import AsyncGenerator, List, Optional
 
 import numpy as np
 
@@ -172,10 +172,23 @@ class ChatterboxTTS(TTSBackend):
             from chatterbox.tts import ChatterboxTTS
 
             logger.info(f"Loading Chatterbox model: {self.model_name} on {self.device}")
-            self._model = ChatterboxTTS.from_pretrained(
-                self.model_name,
-                device=self.device
-            )
+            
+            # ChatterboxTTS.from_pretrained(model_name, device) - try different signatures
+            try:
+                # Try with device as keyword argument
+                self._model = ChatterboxTTS.from_pretrained(
+                    self.model_name,
+                    device=self.device
+                )
+            except TypeError as e:
+                if "takes 2 positional arguments but 3 were given" in str(e):
+                    # Try without device, then move to device
+                    logger.info("Trying without device parameter...")
+                    self._model = ChatterboxTTS.from_pretrained(self.model_name)
+                    self._model = self._model.to(self.device)
+                else:
+                    raise
+            
             self._initialized = True
             logger.info("Chatterbox TTS initialized successfully")
         except ImportError:
@@ -197,45 +210,41 @@ class ChatterboxTTS(TTSBackend):
         cfg_weight = request.cfg_weight or self.cfg_weight
         voice_ref = request.voice_reference or self.voice_reference
 
-        # Chatterbox Turbo supports streaming
-        if hasattr(self._model, 'generate_stream'):
-            # Streaming generation
-            async for chunk in self._generate_stream(request.text, exaggeration, cfg_weight, voice_ref):
+        # Split text into sentences for streaming
+        sentences = self._split_into_sentences(request.text)
+        
+        if len(sentences) == 1:
+            # Single sentence - generate and stream in chunks
+            async for chunk in self._generate_and_stream_single(
+                request.text, exaggeration, cfg_weight, voice_ref
+            ):
                 yield chunk
         else:
-            # Fallback: generate full and chunk
-            audio = await self._generate_full(request.text, exaggeration, cfg_weight, voice_ref)
-            # Split into chunks for streaming simulation
-            chunk_size = self._sample_rate // 10  # 100ms chunks
-            for i in range(0, len(audio), chunk_size):
-                chunk_audio = audio[i:i + chunk_size]
-                is_final = i + chunk_size >= len(audio)
-                yield TTSChunk(
-                    audio=chunk_audio,
-                    sample_rate=self._sample_rate,
-                    text=request.text if is_final else "",
-                    is_final=is_final
-                )
-                await asyncio.sleep(0.01)
+            # Multiple sentences - generate each sentence and stream
+            for i, sentence in enumerate(sentences):
+                is_last = (i == len(sentences) - 1)
+                async for chunk in self._generate_and_stream_single(
+                    sentence, exaggeration, cfg_weight, voice_ref, is_last
+                ):
+                    yield chunk
 
-    async def _generate_stream(
+    async def _generate_and_stream_single(
         self,
         text: str,
         exaggeration: float,
         cfg_weight: float,
-        voice_reference: Optional[str]
+        voice_reference: Optional[str],
+        is_last: bool = True
     ) -> AsyncGenerator[TTSChunk, None]:
-        """Stream generation using Chatterbox Turbo's native streaming."""
-        # This is a placeholder for actual Chatterbox Turbo streaming API
-        # The actual API may differ - check chatterbox-tts documentation
+        """Generate audio for a single sentence and stream in chunks."""
         import torch
 
-        # For now, generate full and yield in chunks
+        # Generate full audio for this sentence
         audio = await self._generate_full(text, exaggeration, cfg_weight, voice_reference)
-
-        # Simulate streaming with timing info
+        
+        # Stream in chunks (100ms chunks)
         chunk_duration = 0.1  # 100ms
-        chunk_samples = int(self._sample_rate * chunk_duration)
+        chunk_samples = int(self._sample_rate * 0.1)
         total_chunks = (len(audio) + chunk_samples - 1) // chunk_samples
 
         for i in range(total_chunks):
@@ -243,15 +252,13 @@ class ChatterboxTTS(TTSBackend):
             end = min(start + chunk_samples, len(audio))
             chunk_audio = audio[start:end]
 
-            # Estimate text segment for this chunk
-            text_progress = (i + 1) / total_chunks
-            text_chars = int(len(text) * text_progress)
-            text_segment = text[:text_chars] if i == total_chunks - 1 else ""
+            # Text segment for this chunk (only for last chunk of last sentence)
+            text_segment = text if (is_last and i == total_chunks - 1) else ""
 
             yield TTSChunk(
                 audio=chunk_audio,
                 sample_rate=self._sample_rate,
-                text=text_segment,
+                text=text if (is_last and i == total_chunks - 1) else "",
                 is_final=(i == total_chunks - 1),
                 timing={
                     "start_ms": int(start / self._sample_rate * 1000),
@@ -260,6 +267,15 @@ class ChatterboxTTS(TTSBackend):
                 }
             )
             await asyncio.sleep(0.001)  # Yield control
+
+    def _split_into_sentences(self, text: str) -> List[str]:
+        """Split text into sentences for streaming."""
+        # Simple sentence splitting - can be improved with nltk/spacy
+        import re
+        # Split on sentence endings followed by space and capital letter
+        sentences = re.split(r'(?<=[.!?])\s+(?=[A-ZА-Я])', text.strip())
+        # Filter empty
+        return [s.strip() for s in sentences if s.strip()]
 
     async def _generate_full(
         self,

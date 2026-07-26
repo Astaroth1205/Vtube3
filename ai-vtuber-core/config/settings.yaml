@@ -32,7 +32,7 @@ llm:
 
 # TTS Configuration (Phase 1: stub, Phase 4+: Chatterbox Turbo)
 tts:
-  backend: "stub"          # stub | chatterbox | chatterbox-turbo
+  backend: "chatterbox-turbo"          # stub | chatterbox | chatterbox-turbo
   model: "chatterbox-turbo" # Target model
   # Chatterbox settings
   device: "cuda"           # cuda | cpu
@@ -86,7 +86,7 @@ input:
 
 # Output / Event Bus (Phase 1: stdout, Phase 6+: WebSocket for VTube Studio)
 output:
-  backend: "stdout"        # stdout | websocket | both
+  backend: "audio"        # audio | stdout | websocket | both
   websocket:
     host: "0.0.0.0"
     port: 8765
