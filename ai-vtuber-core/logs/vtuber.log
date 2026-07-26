@@ -509,3 +509,19 @@ ImportError: Cannot find embedder in graphiti_core.embedder and sentence-transfo
 01:24:01 | INFO     | src.core.brain | Starting VTuber main loop...
 01:24:07 | INFO     | src.core.brain | Processing message from User: Привет
 01:24:20 | INFO     | src.core.brain | Response generated in 12.41s
+01:25:39 | INFO     | src.core.brain | Initializing VTuber Brain...
+01:25:39 | INFO     | src.tts.tts | Stub TTS initialized
+01:25:40 | WARNING  | src.memory.memory | Graphiti initialization failed, falling back to stub memory: Cannot find embedder in graphiti_core.embedder and sentence-transformers not available
+01:25:40 | INFO     | src.memory.memory | Using stub memory as fallback
+01:25:40 | INFO     | src.memory.memory | Memory manager initialized
+01:25:40 | INFO     | src.output.output | Audio player initialized
+01:25:40 | INFO     | src.output.output | Stdout output initialized
+01:25:40 | INFO     | src.output.output | Output manager initialized
+01:25:40 | INFO     | src.input.chat | Terminal chat source connected
+01:25:40 | INFO     | src.input.chat | Input manager started with 1 sources
+01:25:40 | INFO     | src.core.brain | VTuber Brain initialized successfully
+01:25:40 | INFO     | src.core.brain | Starting VTuber main loop...
+01:25:51 | INFO     | src.core.brain | Processing message from User: Привет. Расскажи о себе
+01:26:11 | INFO     | src.core.brain | Response generated in 20.92s
+03:21:23 | INFO     | src.core.brain | Processing message from User: Как тебя зовут?
+03:21:34 | INFO     | src.core.brain | Response generated in 11.56s
