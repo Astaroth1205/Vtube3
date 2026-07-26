@@ -1091,3 +1091,21 @@ TypeError: ChatterboxTTS.from_pretrained() got multiple values for argument 'dev
 05:36:34 | INFO     | src.tts.tts | Chatterbox TTS shutdown
 05:36:34 | INFO     | src.memory.memory | Graphiti memory shutdown
 05:36:34 | INFO     | src.core.brain | VTuber Brain shutdown complete
+05:41:01 | INFO     | src.core.brain | Initializing VTuber Brain...
+05:41:05 | INFO     | src.tts.tts | Loading Chatterbox model: chatterbox-turbo on cuda
+05:41:05 | ERROR    | src.tts.tts | Failed to initialize Chatterbox: ChatterboxTTS.from_pretrained() got multiple values for argument 'device'
+05:41:05 | ERROR    | root | Fatal error: ChatterboxTTS.from_pretrained() got multiple values for argument 'device'
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\main.py", line 58, in main
+    await brain.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\core\brain.py", line 83, in initialize
+    await component.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\tts\tts.py", line 179, in initialize
+    self._model = ChatterboxTTS.from_pretrained(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: ChatterboxTTS.from_pretrained() got multiple values for argument 'device'
+05:41:05 | INFO     | src.core.brain | Shutting down VTuber Brain...
+05:41:05 | INFO     | src.input.chat | Input manager stopped
+05:41:05 | INFO     | src.tts.tts | Chatterbox TTS shutdown
+05:41:05 | INFO     | src.memory.memory | Graphiti memory shutdown
+05:41:05 | INFO     | src.core.brain | VTuber Brain shutdown complete
