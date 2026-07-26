@@ -154,7 +154,13 @@ class ChatterboxTTS(TTSBackend):
         sample_rate: int = 24000
     ):
         self.model_name = model_name
+        # Validate device string - fallback to cuda if invalid
+        valid_devices = {"cuda", "cpu", "mps"}
+        if device not in valid_devices:
+            logger.warning(f"Invalid device string: '{device}', falling back to 'cuda'")
+            device = "cuda"
         self.device = device
+        self.model_name = model_name
         self.voice_reference = voice_reference
         self.exaggeration = exaggeration
         self.cfg_weight = cfg_weight
@@ -173,6 +179,12 @@ class ChatterboxTTS(TTSBackend):
 
             logger.info(f"Loading Chatterbox model: {self.model_name} on {self.device}")
             
+            # Ensure device is valid - fallback to cuda if invalid
+            valid_devices = {"cuda", "cpu", "mps"}
+            if self.device not in valid_devices:
+                logger.warning(f"Invalid device string: '{self.device}', falling back to 'cuda'")
+                self.device = "cuda"
+            
             # ChatterboxTTS.from_pretrained has different signatures across versions
             # Try different signatures in order of likelihood
             try:
@@ -182,7 +194,8 @@ class ChatterboxTTS(TTSBackend):
                     self.device
                 )
             except TypeError as e:
-                if "multiple values for argument 'device'" in str(e):
+                error_str = str(e)
+                if "multiple values for argument 'device'" in error_str:
                     # Try with keyword argument
                     try:
                         self._model = ChatterboxTTS.from_pretrained(
@@ -194,7 +207,7 @@ class ChatterboxTTS(TTSBackend):
                         logger.info("Loading model without device, then moving...")
                         self._model = ChatterboxTTS.from_pretrained(self.model_name)
                         self._model = self._model.to(self.device)
-                elif "takes 2 positional arguments but 3 were given" in str(e):
+                elif "takes 2 positional arguments but 3 were given" in error_str:
                     # Try keyword argument
                     try:
                         self._model = ChatterboxTTS.from_pretrained(
