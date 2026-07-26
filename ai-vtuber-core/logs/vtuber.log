@@ -1,0 +1,511 @@
+21:46:30 | INFO     | src.core.brain | Initializing VTuber Brain...
+21:46:30 | INFO     | src.tts.tts | Stub TTS initialized
+21:46:30 | INFO     | src.memory.memory | Stub memory initialized
+21:46:30 | INFO     | src.memory.memory | Memory manager initialized
+21:46:30 | INFO     | src.output.output | Audio player initialized
+21:46:30 | INFO     | src.output.output | Stdout output initialized
+21:46:30 | INFO     | src.output.output | Output manager initialized
+21:46:30 | INFO     | src.input.chat | Terminal chat source connected
+21:46:30 | INFO     | src.input.chat | Input manager started with 1 sources
+21:46:30 | INFO     | src.core.brain | VTuber Brain initialized successfully
+21:46:30 | INFO     | src.core.brain | Starting VTuber main loop...
+21:47:03 | ERROR    | src.input.chat | Message handler error: 'ChatMessage' object has no attribute 'to_dict'
+21:47:03 | ERROR    | src.core.brain | Main loop error: 'Settings' object has no attribute 'attention'
+21:57:49 | INFO     | src.core.brain | Initializing VTuber Brain...
+21:57:49 | INFO     | src.tts.tts | Stub TTS initialized
+21:57:49 | INFO     | src.memory.memory | Stub memory initialized
+21:57:49 | INFO     | src.memory.memory | Memory manager initialized
+21:57:49 | INFO     | src.output.output | Audio player initialized
+21:57:49 | INFO     | src.output.output | Stdout output initialized
+21:57:49 | INFO     | src.output.output | Output manager initialized
+21:57:49 | INFO     | src.input.chat | Terminal chat source connected
+21:57:49 | INFO     | src.input.chat | Input manager started with 1 sources
+21:57:49 | INFO     | src.core.brain | VTuber Brain initialized successfully
+21:57:49 | INFO     | src.core.brain | Starting VTuber main loop...
+21:58:16 | INFO     | src.core.brain | Processing message from User: Привет
+21:58:16 | ERROR    | src.core.brain | Error processing message: 'MemoryManager' object has no attribute 'retrieve'
+21:58:16 | ERROR    | src.core.brain | Main loop error: 'EventBus' object has no attribute 'emit'
+21:58:31 | INFO     | src.core.brain | Processing message from User: Как дела
+21:58:31 | ERROR    | src.core.brain | Error processing message: 'MemoryManager' object has no attribute 'retrieve'
+21:58:31 | ERROR    | src.core.brain | Main loop error: 'EventBus' object has no attribute 'emit'
+21:58:59 | INFO     | src.core.brain | Initializing VTuber Brain...
+21:58:59 | INFO     | src.tts.tts | Stub TTS initialized
+21:58:59 | INFO     | src.memory.memory | Stub memory initialized
+21:58:59 | INFO     | src.memory.memory | Memory manager initialized
+21:58:59 | INFO     | src.output.output | Audio player initialized
+21:58:59 | INFO     | src.output.output | Stdout output initialized
+21:58:59 | INFO     | src.output.output | Output manager initialized
+21:58:59 | INFO     | src.input.chat | Terminal chat source connected
+21:58:59 | INFO     | src.input.chat | Input manager started with 1 sources
+21:58:59 | INFO     | src.core.brain | VTuber Brain initialized successfully
+21:58:59 | INFO     | src.core.brain | Starting VTuber main loop...
+21:59:02 | INFO     | src.core.brain | Processing message from User: Привет
+21:59:02 | ERROR    | src.core.brain | Error processing message: 'MemoryManager' object has no attribute 'retrieve'
+21:59:02 | ERROR    | src.core.brain | Main loop error: 'EventBus' object has no attribute 'emit'
+22:04:18 | INFO     | src.core.brain | Initializing VTuber Brain...
+22:04:18 | INFO     | src.tts.tts | Stub TTS initialized
+22:04:18 | INFO     | src.memory.memory | Stub memory initialized
+22:04:18 | INFO     | src.memory.memory | Memory manager initialized
+22:04:18 | INFO     | src.output.output | Audio player initialized
+22:04:18 | INFO     | src.output.output | Stdout output initialized
+22:04:18 | INFO     | src.output.output | Output manager initialized
+22:04:18 | INFO     | src.input.chat | Terminal chat source connected
+22:04:18 | INFO     | src.input.chat | Input manager started with 1 sources
+22:04:18 | INFO     | src.core.brain | VTuber Brain initialized successfully
+22:04:18 | INFO     | src.core.brain | Starting VTuber main loop...
+22:04:21 | INFO     | src.core.brain | Processing message from User: Привет
+22:04:23 | INFO     | src.core.brain | Response generated in 1.51s
+22:04:37 | INFO     | src.core.brain | Processing message from User: 🎤 [SPEECH START] : Привет! Как дела?...
+22:04:39 | INFO     | src.core.brain | Response generated in 1.51s
+22:04:49 | INFO     | src.core.brain | Processing message from User: └─ Chunk: 'дела?' (500-750ms)
+22:04:50 | INFO     | src.core.brain | Response generated in 1.33s
+22:05:00 | INFO     | src.core.brain | Processing message from User: 🎤 [SPEECH START] : Привет! Как дела?...
+22:05:01 | INFO     | src.core.brain | Response generated in 1.08s
+22:05:11 | INFO     | src.core.brain | Processing message from User: └─ Chunk: 'дела?' (500-750ms)
+22:05:13 | INFO     | src.core.brain | Response generated in 1.12s
+22:45:33 | INFO     | src.core.brain | Initializing VTuber Brain...
+22:45:33 | ERROR    | src.tts.tts | Chatterbox not installed. Install with: pip install chatterbox-tts
+22:45:33 | ERROR    | root | Fatal error: No module named 'torch'
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\main.py", line 58, in main
+    await brain.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\core\brain.py", line 83, in initialize
+    await component.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\tts\tts.py", line 171, in initialize
+    import torch
+ModuleNotFoundError: No module named 'torch'
+22:45:33 | INFO     | src.core.brain | Shutting down VTuber Brain...
+22:45:33 | INFO     | src.input.chat | Input manager stopped
+22:45:33 | INFO     | src.tts.tts | Chatterbox TTS shutdown
+22:45:33 | INFO     | src.memory.memory | Graphiti memory shutdown
+22:45:33 | INFO     | src.core.brain | VTuber Brain shutdown complete
+22:49:46 | INFO     | src.core.brain | Initializing VTuber Brain...
+22:49:46 | ERROR    | src.tts.tts | Chatterbox not installed. Install with: pip install chatterbox-tts
+22:49:46 | ERROR    | root | Fatal error: No module named 'torch'
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\main.py", line 58, in main
+    await brain.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\core\brain.py", line 83, in initialize
+    await component.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\tts\tts.py", line 171, in initialize
+    import torch
+ModuleNotFoundError: No module named 'torch'
+22:49:46 | INFO     | src.core.brain | Shutting down VTuber Brain...
+22:49:46 | INFO     | src.input.chat | Input manager stopped
+22:49:46 | INFO     | src.tts.tts | Chatterbox TTS shutdown
+22:49:46 | INFO     | src.memory.memory | Graphiti memory shutdown
+22:49:46 | INFO     | src.core.brain | VTuber Brain shutdown complete
+22:59:56 | INFO     | src.core.brain | Initializing VTuber Brain...
+22:59:56 | INFO     | src.tts.tts | Stub TTS initialized
+22:59:57 | ERROR    | src.memory.memory | Graphiti not installed. Install with: pip install graphiti-core
+22:59:57 | ERROR    | root | Fatal error: cannot import name 'OllamaClient' from 'graphiti_core.llm_client' (C:\Vtuber\ai-vtuber-core\.venv\Lib\site-packages\graphiti_core\llm_client\__init__.py)
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\main.py", line 58, in main
+    await brain.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\core\brain.py", line 83, in initialize
+    await component.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\memory\memory.py", line 375, in initialize
+    await self.long_term.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\memory\memory.py", line 166, in initialize
+    from graphiti_core.llm_client import OllamaClient
+ImportError: cannot import name 'OllamaClient' from 'graphiti_core.llm_client' (C:\Vtuber\ai-vtuber-core\.venv\Lib\site-packages\graphiti_core\llm_client\__init__.py)
+22:59:57 | INFO     | src.core.brain | Shutting down VTuber Brain...
+22:59:57 | INFO     | src.input.chat | Input manager stopped
+22:59:57 | INFO     | src.tts.tts | Stub TTS shutdown
+22:59:57 | INFO     | src.memory.memory | Graphiti memory shutdown
+22:59:57 | INFO     | src.core.brain | VTuber Brain shutdown complete
+23:03:20 | INFO     | src.core.brain | Initializing VTuber Brain...
+23:03:20 | INFO     | src.tts.tts | Stub TTS initialized
+23:03:20 | ERROR    | src.memory.memory | Graphiti not installed. Install with: pip install graphiti-core
+23:03:20 | ERROR    | root | Fatal error: cannot import name 'OllamaClient' from 'graphiti_core.llm_client' (C:\Vtuber\ai-vtuber-core\.venv\Lib\site-packages\graphiti_core\llm_client\__init__.py)
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\main.py", line 58, in main
+    await brain.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\core\brain.py", line 83, in initialize
+    await component.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\memory\memory.py", line 375, in initialize
+    await self.long_term.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\memory\memory.py", line 166, in initialize
+    from graphiti_core.llm_client import OllamaClient
+ImportError: cannot import name 'OllamaClient' from 'graphiti_core.llm_client' (C:\Vtuber\ai-vtuber-core\.venv\Lib\site-packages\graphiti_core\llm_client\__init__.py)
+23:03:20 | INFO     | src.core.brain | Shutting down VTuber Brain...
+23:03:20 | INFO     | src.input.chat | Input manager stopped
+23:03:20 | INFO     | src.tts.tts | Stub TTS shutdown
+23:03:20 | INFO     | src.memory.memory | Graphiti memory shutdown
+23:03:20 | INFO     | src.core.brain | VTuber Brain shutdown complete
+23:15:29 | INFO     | src.core.brain | Initializing VTuber Brain...
+23:15:29 | INFO     | src.tts.tts | Stub TTS initialized
+23:15:30 | ERROR    | src.memory.memory | Graphiti not installed. Install with: pip install graphiti-core
+23:15:30 | ERROR    | root | Fatal error: cannot import name 'OllamaClient' from 'graphiti_core.llm_client' (C:\Vtuber\ai-vtuber-core\.venv\Lib\site-packages\graphiti_core\llm_client\__init__.py)
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\main.py", line 58, in main
+    await brain.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\core\brain.py", line 83, in initialize
+    await component.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\memory\memory.py", line 375, in initialize
+    await self.long_term.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\memory\memory.py", line 166, in initialize
+    from graphiti_core.llm_client import OllamaClient
+ImportError: cannot import name 'OllamaClient' from 'graphiti_core.llm_client' (C:\Vtuber\ai-vtuber-core\.venv\Lib\site-packages\graphiti_core\llm_client\__init__.py)
+23:15:30 | INFO     | src.core.brain | Shutting down VTuber Brain...
+23:15:30 | INFO     | src.input.chat | Input manager stopped
+23:15:30 | INFO     | src.tts.tts | Stub TTS shutdown
+23:15:30 | INFO     | src.memory.memory | Graphiti memory shutdown
+23:15:30 | INFO     | src.core.brain | VTuber Brain shutdown complete
+23:15:58 | INFO     | src.core.brain | Initializing VTuber Brain...
+23:15:58 | INFO     | src.tts.tts | Stub TTS initialized
+23:15:59 | ERROR    | src.memory.memory | Graphiti not installed. Install with: pip install graphiti-core
+23:15:59 | ERROR    | root | Fatal error: cannot import name 'OllamaClient' from 'graphiti_core.llm_client' (C:\Vtuber\ai-vtuber-core\.venv\Lib\site-packages\graphiti_core\llm_client\__init__.py)
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\main.py", line 58, in main
+    await brain.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\core\brain.py", line 83, in initialize
+    await component.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\memory\memory.py", line 375, in initialize
+    await self.long_term.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\memory\memory.py", line 166, in initialize
+    from graphiti_core.llm_client import OllamaClient
+ImportError: cannot import name 'OllamaClient' from 'graphiti_core.llm_client' (C:\Vtuber\ai-vtuber-core\.venv\Lib\site-packages\graphiti_core\llm_client\__init__.py)
+23:15:59 | INFO     | src.core.brain | Shutting down VTuber Brain...
+23:15:59 | INFO     | src.input.chat | Input manager stopped
+23:15:59 | INFO     | src.tts.tts | Stub TTS shutdown
+23:15:59 | INFO     | src.memory.memory | Graphiti memory shutdown
+23:15:59 | INFO     | src.core.brain | VTuber Brain shutdown complete
+23:28:00 | INFO     | src.core.brain | Initializing VTuber Brain...
+23:28:00 | INFO     | src.tts.tts | Stub TTS initialized
+23:28:01 | ERROR    | src.memory.memory | Graphiti not installed or API changed: cannot import name 'Embedder' from 'graphiti_core.embedder' (C:\Python311\Lib\site-packages\graphiti_core\embedder\__init__.py)
+23:28:01 | ERROR    | src.memory.memory | Install with: pip install graphiti-core
+23:28:01 | ERROR    | root | Fatal error: cannot import name 'Embedder' from 'graphiti_core.embedder' (C:\Python311\Lib\site-packages\graphiti_core\embedder\__init__.py)
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\src\memory\memory.py", line 178, in initialize
+    from graphiti_core.embedder import OllamaEmbedder
+ImportError: cannot import name 'OllamaEmbedder' from 'graphiti_core.embedder' (C:\Python311\Lib\site-packages\graphiti_core\embedder\__init__.py)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\src\memory\memory.py", line 181, in initialize
+    from graphiti_core.embedder.ollama_embedder import OllamaEmbedder
+ModuleNotFoundError: No module named 'graphiti_core.embedder.ollama_embedder'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\main.py", line 58, in main
+    await brain.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\core\brain.py", line 83, in initialize
+    await component.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\memory\memory.py", line 391, in initialize
+    await self.long_term.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\memory\memory.py", line 183, in initialize
+    from graphiti_core.embedder import Embedder as OllamaEmbedder
+ImportError: cannot import name 'Embedder' from 'graphiti_core.embedder' (C:\Python311\Lib\site-packages\graphiti_core\embedder\__init__.py)
+23:28:01 | INFO     | src.core.brain | Shutting down VTuber Brain...
+23:28:01 | INFO     | src.input.chat | Input manager stopped
+23:28:01 | INFO     | src.tts.tts | Stub TTS shutdown
+23:28:01 | INFO     | src.memory.memory | Graphiti memory shutdown
+23:28:01 | INFO     | src.core.brain | VTuber Brain shutdown complete
+23:28:09 | INFO     | src.core.brain | Initializing VTuber Brain...
+23:28:09 | INFO     | src.tts.tts | Stub TTS initialized
+23:28:10 | ERROR    | src.memory.memory | Graphiti not installed or API changed: cannot import name 'Embedder' from 'graphiti_core.embedder' (C:\Vtuber\ai-vtuber-core\.venv\Lib\site-packages\graphiti_core\embedder\__init__.py)
+23:28:10 | ERROR    | src.memory.memory | Install with: pip install graphiti-core
+23:28:10 | ERROR    | root | Fatal error: cannot import name 'Embedder' from 'graphiti_core.embedder' (C:\Vtuber\ai-vtuber-core\.venv\Lib\site-packages\graphiti_core\embedder\__init__.py)
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\src\memory\memory.py", line 178, in initialize
+    from graphiti_core.embedder import OllamaEmbedder
+ImportError: cannot import name 'OllamaEmbedder' from 'graphiti_core.embedder' (C:\Vtuber\ai-vtuber-core\.venv\Lib\site-packages\graphiti_core\embedder\__init__.py)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\src\memory\memory.py", line 181, in initialize
+    from graphiti_core.embedder.ollama_embedder import OllamaEmbedder
+ModuleNotFoundError: No module named 'graphiti_core.embedder.ollama_embedder'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\main.py", line 58, in main
+    await brain.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\core\brain.py", line 83, in initialize
+    await component.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\memory\memory.py", line 391, in initialize
+    await self.long_term.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\memory\memory.py", line 183, in initialize
+    from graphiti_core.embedder import Embedder as OllamaEmbedder
+ImportError: cannot import name 'Embedder' from 'graphiti_core.embedder' (C:\Vtuber\ai-vtuber-core\.venv\Lib\site-packages\graphiti_core\embedder\__init__.py)
+23:28:10 | INFO     | src.core.brain | Shutting down VTuber Brain...
+23:28:10 | INFO     | src.input.chat | Input manager stopped
+23:28:10 | INFO     | src.tts.tts | Stub TTS shutdown
+23:28:10 | INFO     | src.memory.memory | Graphiti memory shutdown
+23:28:10 | INFO     | src.core.brain | VTuber Brain shutdown complete
+23:29:11 | INFO     | src.core.brain | Initializing VTuber Brain...
+23:29:11 | INFO     | src.tts.tts | Stub TTS initialized
+23:29:12 | ERROR    | src.memory.memory | Graphiti not installed or API changed: cannot import name 'Embedder' from 'graphiti_core.embedder' (C:\Vtuber\ai-vtuber-core\.venv\Lib\site-packages\graphiti_core\embedder\__init__.py)
+23:29:12 | ERROR    | src.memory.memory | Install with: pip install graphiti-core
+23:29:12 | ERROR    | root | Fatal error: cannot import name 'Embedder' from 'graphiti_core.embedder' (C:\Vtuber\ai-vtuber-core\.venv\Lib\site-packages\graphiti_core\embedder\__init__.py)
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\src\memory\memory.py", line 178, in initialize
+    from graphiti_core.embedder import OllamaEmbedder
+ImportError: cannot import name 'OllamaEmbedder' from 'graphiti_core.embedder' (C:\Vtuber\ai-vtuber-core\.venv\Lib\site-packages\graphiti_core\embedder\__init__.py)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\src\memory\memory.py", line 181, in initialize
+    from graphiti_core.embedder.ollama_embedder import OllamaEmbedder
+ModuleNotFoundError: No module named 'graphiti_core.embedder.ollama_embedder'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\main.py", line 58, in main
+    await brain.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\core\brain.py", line 83, in initialize
+    await component.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\memory\memory.py", line 391, in initialize
+    await self.long_term.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\memory\memory.py", line 183, in initialize
+    from graphiti_core.embedder import Embedder as OllamaEmbedder
+ImportError: cannot import name 'Embedder' from 'graphiti_core.embedder' (C:\Vtuber\ai-vtuber-core\.venv\Lib\site-packages\graphiti_core\embedder\__init__.py)
+23:29:12 | INFO     | src.core.brain | Shutting down VTuber Brain...
+23:29:12 | INFO     | src.input.chat | Input manager stopped
+23:29:12 | INFO     | src.tts.tts | Stub TTS shutdown
+23:29:12 | INFO     | src.memory.memory | Graphiti memory shutdown
+23:29:12 | INFO     | src.core.brain | VTuber Brain shutdown complete
+00:56:03 | INFO     | src.core.brain | Initializing VTuber Brain...
+00:56:03 | INFO     | src.tts.tts | Stub TTS initialized
+00:56:04 | ERROR    | src.memory.memory | Graphiti not installed or API changed: Cannot find embedder in graphiti_core.embedder and sentence-transformers not available
+00:56:04 | ERROR    | src.memory.memory | Install with: pip install graphiti-core
+00:56:04 | ERROR    | root | Fatal error: Cannot find embedder in graphiti_core.embedder and sentence-transformers not available
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\src\memory\memory.py", line 183, in initialize
+    from graphiti_core.embedder import OllamaEmbedder
+ImportError: cannot import name 'OllamaEmbedder' from 'graphiti_core.embedder' (C:\Python311\Lib\site-packages\graphiti_core\embedder\__init__.py)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\src\memory\memory.py", line 186, in initialize
+    from graphiti_core.embedder.ollama_embedder import OllamaEmbedder
+ModuleNotFoundError: No module named 'graphiti_core.embedder.ollama_embedder'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\src\memory\memory.py", line 189, in initialize
+    from graphiti_core.embedder import Embedder as OllamaEmbedder
+ImportError: cannot import name 'Embedder' from 'graphiti_core.embedder' (C:\Python311\Lib\site-packages\graphiti_core\embedder\__init__.py)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\src\memory\memory.py", line 193, in initialize
+    from sentence_transformers import SentenceTransformer
+ModuleNotFoundError: No module named 'sentence_transformers'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\main.py", line 58, in main
+    await brain.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\core\brain.py", line 83, in initialize
+    await component.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\memory\memory.py", line 413, in initialize
+    await self.long_term.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\memory\memory.py", line 197, in initialize
+    raise ImportError("Cannot find embedder in graphiti_core.embedder and sentence-transformers not available")
+ImportError: Cannot find embedder in graphiti_core.embedder and sentence-transformers not available
+00:56:04 | INFO     | src.core.brain | Shutting down VTuber Brain...
+00:56:04 | INFO     | src.input.chat | Input manager stopped
+00:56:04 | INFO     | src.tts.tts | Stub TTS shutdown
+00:56:04 | INFO     | src.memory.memory | Graphiti memory shutdown
+00:56:04 | INFO     | src.core.brain | VTuber Brain shutdown complete
+00:56:14 | INFO     | src.core.brain | Initializing VTuber Brain...
+00:56:14 | INFO     | src.tts.tts | Stub TTS initialized
+00:56:15 | ERROR    | src.memory.memory | Graphiti not installed or API changed: Cannot find embedder in graphiti_core.embedder and sentence-transformers not available
+00:56:15 | ERROR    | src.memory.memory | Install with: pip install graphiti-core
+00:56:15 | ERROR    | root | Fatal error: Cannot find embedder in graphiti_core.embedder and sentence-transformers not available
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\src\memory\memory.py", line 183, in initialize
+    from graphiti_core.embedder import OllamaEmbedder
+ImportError: cannot import name 'OllamaEmbedder' from 'graphiti_core.embedder' (C:\Vtuber\ai-vtuber-core\.venv\Lib\site-packages\graphiti_core\embedder\__init__.py)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\src\memory\memory.py", line 186, in initialize
+    from graphiti_core.embedder.ollama_embedder import OllamaEmbedder
+ModuleNotFoundError: No module named 'graphiti_core.embedder.ollama_embedder'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\src\memory\memory.py", line 189, in initialize
+    from graphiti_core.embedder import Embedder as OllamaEmbedder
+ImportError: cannot import name 'Embedder' from 'graphiti_core.embedder' (C:\Vtuber\ai-vtuber-core\.venv\Lib\site-packages\graphiti_core\embedder\__init__.py)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\src\memory\memory.py", line 193, in initialize
+    from sentence_transformers import SentenceTransformer
+ModuleNotFoundError: No module named 'sentence_transformers'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\main.py", line 58, in main
+    await brain.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\core\brain.py", line 83, in initialize
+    await component.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\memory\memory.py", line 413, in initialize
+    await self.long_term.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\memory\memory.py", line 197, in initialize
+    raise ImportError("Cannot find embedder in graphiti_core.embedder and sentence-transformers not available")
+ImportError: Cannot find embedder in graphiti_core.embedder and sentence-transformers not available
+00:56:15 | INFO     | src.core.brain | Shutting down VTuber Brain...
+00:56:15 | INFO     | src.input.chat | Input manager stopped
+00:56:15 | INFO     | src.tts.tts | Stub TTS shutdown
+00:56:15 | INFO     | src.memory.memory | Graphiti memory shutdown
+00:56:15 | INFO     | src.core.brain | VTuber Brain shutdown complete
+01:00:25 | INFO     | src.core.brain | Initializing VTuber Brain...
+01:00:25 | INFO     | src.tts.tts | Stub TTS initialized
+01:00:26 | ERROR    | src.memory.memory | Graphiti not installed or API changed: Cannot find embedder in graphiti_core.embedder and sentence-transformers not available
+01:00:26 | ERROR    | src.memory.memory | Install with: pip install graphiti-core
+01:00:26 | ERROR    | root | Fatal error: Cannot find embedder in graphiti_core.embedder and sentence-transformers not available
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\src\memory\memory.py", line 183, in initialize
+    from graphiti_core.embedder import OllamaEmbedder
+ImportError: cannot import name 'OllamaEmbedder' from 'graphiti_core.embedder' (C:\Vtuber\ai-vtuber-core\.venv\Lib\site-packages\graphiti_core\embedder\__init__.py)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\src\memory\memory.py", line 186, in initialize
+    from graphiti_core.embedder.ollama_embedder import OllamaEmbedder
+ModuleNotFoundError: No module named 'graphiti_core.embedder.ollama_embedder'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\src\memory\memory.py", line 189, in initialize
+    from graphiti_core.embedder import Embedder as OllamaEmbedder
+ImportError: cannot import name 'Embedder' from 'graphiti_core.embedder' (C:\Vtuber\ai-vtuber-core\.venv\Lib\site-packages\graphiti_core\embedder\__init__.py)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\src\memory\memory.py", line 193, in initialize
+    from sentence_transformers import SentenceTransformer
+ModuleNotFoundError: No module named 'sentence_transformers'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\main.py", line 58, in main
+    await brain.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\core\brain.py", line 83, in initialize
+    await component.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\memory\memory.py", line 413, in initialize
+    await self.long_term.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\memory\memory.py", line 197, in initialize
+    raise ImportError("Cannot find embedder in graphiti_core.embedder and sentence-transformers not available")
+ImportError: Cannot find embedder in graphiti_core.embedder and sentence-transformers not available
+01:00:26 | INFO     | src.core.brain | Shutting down VTuber Brain...
+01:00:26 | INFO     | src.input.chat | Input manager stopped
+01:00:26 | INFO     | src.tts.tts | Stub TTS shutdown
+01:00:26 | INFO     | src.memory.memory | Graphiti memory shutdown
+01:00:26 | INFO     | src.core.brain | VTuber Brain shutdown complete
+01:00:59 | INFO     | src.core.brain | Initializing VTuber Brain...
+01:00:59 | INFO     | src.tts.tts | Stub TTS initialized
+01:01:00 | ERROR    | src.memory.memory | Graphiti not installed or API changed: Cannot find embedder in graphiti_core.embedder and sentence-transformers not available
+01:01:00 | ERROR    | src.memory.memory | Install with: pip install graphiti-core
+01:01:00 | ERROR    | root | Fatal error: Cannot find embedder in graphiti_core.embedder and sentence-transformers not available
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\src\memory\memory.py", line 183, in initialize
+    from graphiti_core.embedder import OllamaEmbedder
+ImportError: cannot import name 'OllamaEmbedder' from 'graphiti_core.embedder' (C:\Vtuber\ai-vtuber-core\.venv\Lib\site-packages\graphiti_core\embedder\__init__.py)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\src\memory\memory.py", line 186, in initialize
+    from graphiti_core.embedder.ollama_embedder import OllamaEmbedder
+ModuleNotFoundError: No module named 'graphiti_core.embedder.ollama_embedder'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\src\memory\memory.py", line 189, in initialize
+    from graphiti_core.embedder import Embedder as OllamaEmbedder
+ImportError: cannot import name 'Embedder' from 'graphiti_core.embedder' (C:\Vtuber\ai-vtuber-core\.venv\Lib\site-packages\graphiti_core\embedder\__init__.py)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\src\memory\memory.py", line 193, in initialize
+    from sentence_transformers import SentenceTransformer
+ModuleNotFoundError: No module named 'sentence_transformers'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Vtuber\ai-vtuber-core\main.py", line 58, in main
+    await brain.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\core\brain.py", line 83, in initialize
+    await component.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\memory\memory.py", line 413, in initialize
+    await self.long_term.initialize()
+  File "C:\Vtuber\ai-vtuber-core\src\memory\memory.py", line 197, in initialize
+    raise ImportError("Cannot find embedder in graphiti_core.embedder and sentence-transformers not available")
+ImportError: Cannot find embedder in graphiti_core.embedder and sentence-transformers not available
+01:01:00 | INFO     | src.core.brain | Shutting down VTuber Brain...
+01:01:00 | INFO     | src.input.chat | Input manager stopped
+01:01:00 | INFO     | src.tts.tts | Stub TTS shutdown
+01:01:00 | INFO     | src.memory.memory | Graphiti memory shutdown
+01:01:00 | INFO     | src.core.brain | VTuber Brain shutdown complete
+01:12:16 | INFO     | src.core.brain | Initializing VTuber Brain...
+01:12:16 | INFO     | src.tts.tts | Stub TTS initialized
+01:12:17 | WARNING  | src.memory.memory | Graphiti initialization failed, falling back to stub memory: Cannot find embedder in graphiti_core.embedder and sentence-transformers not available
+01:12:17 | INFO     | src.memory.memory | Using stub memory as fallback
+01:12:17 | INFO     | src.memory.memory | Memory manager initialized
+01:12:17 | INFO     | src.output.output | Audio player initialized
+01:12:17 | INFO     | src.output.output | Stdout output initialized
+01:12:17 | INFO     | src.output.output | Output manager initialized
+01:12:17 | INFO     | src.input.chat | Terminal chat source connected
+01:12:17 | INFO     | src.input.chat | Input manager started with 1 sources
+01:12:17 | INFO     | src.core.brain | VTuber Brain initialized successfully
+01:12:17 | INFO     | src.core.brain | Starting VTuber main loop...
+01:14:37 | INFO     | src.core.brain | Initializing VTuber Brain...
+01:14:37 | INFO     | src.tts.tts | Stub TTS initialized
+01:14:37 | WARNING  | src.memory.memory | Graphiti initialization failed, falling back to stub memory: Cannot find embedder in graphiti_core.embedder and sentence-transformers not available
+01:14:37 | INFO     | src.memory.memory | Using stub memory as fallback
+01:14:37 | INFO     | src.memory.memory | Memory manager initialized
+01:14:38 | INFO     | src.output.output | Audio player initialized
+01:14:38 | INFO     | src.output.output | Stdout output initialized
+01:14:38 | INFO     | src.output.output | Output manager initialized
+01:14:38 | INFO     | src.input.chat | Terminal chat source connected
+01:14:38 | INFO     | src.input.chat | Input manager started with 1 sources
+01:14:38 | INFO     | src.core.brain | VTuber Brain initialized successfully
+01:14:38 | INFO     | src.core.brain | Starting VTuber main loop...
+01:14:43 | INFO     | src.core.brain | Processing message from User: Привет
+01:14:43 | ERROR    | src.core.brain | Error processing message: 'NoneType' object has no attribute 'search'
+01:14:43 | INFO     | src.core.brain | Response generated in 0.00s
+01:15:06 | INFO     | src.core.brain | Processing message from User: Как дела?
+01:15:06 | ERROR    | src.core.brain | Error processing message: 'NoneType' object has no attribute 'search'
+01:15:06 | INFO     | src.core.brain | Response generated in 0.00s
+01:24:00 | INFO     | src.core.brain | Initializing VTuber Brain...
+01:24:00 | INFO     | src.tts.tts | Stub TTS initialized
+01:24:01 | WARNING  | src.memory.memory | Graphiti initialization failed, falling back to stub memory: Cannot find embedder in graphiti_core.embedder and sentence-transformers not available
+01:24:01 | INFO     | src.memory.memory | Using stub memory as fallback
+01:24:01 | INFO     | src.memory.memory | Memory manager initialized
+01:24:01 | INFO     | src.output.output | Audio player initialized
+01:24:01 | INFO     | src.output.output | Stdout output initialized
+01:24:01 | INFO     | src.output.output | Output manager initialized
+01:24:01 | INFO     | src.input.chat | Terminal chat source connected
+01:24:01 | INFO     | src.input.chat | Input manager started with 1 sources
+01:24:01 | INFO     | src.core.brain | VTuber Brain initialized successfully
+01:24:01 | INFO     | src.core.brain | Starting VTuber main loop...
+01:24:07 | INFO     | src.core.brain | Processing message from User: Привет
+01:24:20 | INFO     | src.core.brain | Response generated in 12.41s

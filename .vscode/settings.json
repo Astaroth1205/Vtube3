@@ -1,0 +1,8 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "/^python -c \"import sys; sys\\.path\\.insert\\(0, 'src'\\); from src\\.llm\\.llm import create_llm_backend; from src\\.core\\.config import get_settings; s = get_settings\\(\\); llm = create_llm_backend\\(s\\.llm\\.backend\\); print\\('LLM backend:', type\\(llm\\)\\.__name__\\)\"$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    }
+}

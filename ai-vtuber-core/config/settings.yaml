@@ -1,0 +1,117 @@
+# AI-VTuber Core Configuration
+# Phase 1: Prototype with stubs, no external dependencies
+
+# Hardware profile (auto-detected or manual override)
+hardware:
+  gpu: "RTX 4080 Super"          # Your GPU model
+  vram_gb: 16              # VRAM in GB
+  os: "Windows"            # Windows/Linux
+  cuda_version: "12.4"     # CUDA version if applicable
+
+# LLM Configuration (Phase 1: stub, Phase 3+: real backend)
+llm:
+  backend: "ollama"          # stub | ollama | openai-compatible | llama.cpp | vllm
+  model: "qwen2.5:14b-instruct-q4_k_m"  # Target model for your 16GB VRAM
+  # Ollama / OpenAI-compatible settings
+  base_url: "http://localhost:11434"   # Ollama default
+  api_key: ""              # If using OpenAI-compatible API
+  # Generation params
+  temperature: 0.8
+  top_p: 0.9
+  max_tokens: 512
+  # Streaming
+  stream: true
+  # System prompt (personality)
+  system_prompt: |
+    Ты — Нейро-стример, живой, проактивный, с характером.
+    Говоришь естественно, с эмоциями, иногда саркастично, иногда поддержчиво.
+    Не отвечаешь на каждое сообщение — у тебя своя воля.
+    Помнишь зрителей и факты между стримами.
+    Ответы короткие (1-3 предложения), как в живом чате.
+    В конце ответа добавляй эмоциональный тег: [emotion: радость/грусть/злость/удивление/спокойствие/смех/саרקазм]
+
+# TTS Configuration (Phase 1: stub, Phase 4+: Chatterbox Turbo)
+tts:
+  backend: "stub"          # stub | chatterbox | chatterbox-turbo
+  model: "chatterbox-turbo" # Target model
+  # Chatterbox settings
+  device: "cuda"           # cuda | cpu
+  voice_reference: "config/voice_ref.wav"  # 5-10 sec reference audio
+  exaggeration: 0.7        # 0.0-1.0, emotion intensity
+  cfg_weight: 0.5          # Classifier-free guidance
+  # Streaming
+  stream_chunk_size: 20    # tokens per chunk
+  sample_rate: 24000       # Chatterbox native sample rate
+
+# Memory Configuration (Phase 1: stub, Phase 4+: Graphiti + Kuzu)
+memory:
+  backend: "graphiti"          # stub | graphiti | graphiti-falkordb | graphiti-neo4j
+  # Graphiti + Kuzu (recommended for 12GB VRAM)
+  graphiti:
+    llm_client: "ollama"   # ollama | openai-compatible
+    llm_model: "qwen2.5:14b-instruct-q4_k_m"
+    embedder: "bge-m3"     # or "nomic-embed-text"
+    # Kuzu settings (embedded, no separate server)
+    kuzu:
+      db_path: "data/kuzu_db"
+    # FalkorDB settings (if using FalkorDB)
+    falkordb:
+      host: "localhost"
+      port: 6379
+      graph_name: "vtuber_memory"
+  # Short-term memory (sliding window)
+  short_term:
+    max_messages: 20
+    max_tokens: 4000
+
+# Input Layer (Phase 1: stdin stub, Phase 5+: Twitch/YouTube)
+input:
+  backend: "terminal"         # terminal | twitch-irc | youtube-chat | discord
+  twitch:
+    channel: ""            # Your Twitch channel name
+    oauth_token: ""        # OAuth token from twitchtokengenerator.com
+    client_id: ""          # Twitch App Client ID
+  youtube:
+    channel_id: ""         # YouTube Channel ID
+    api_key: ""            # YouTube Data API v3 key
+  # Rate limiting & priority queue
+  rate_limit:
+    max_per_minute: 10
+    cooldown_seconds: 5
+  priority:
+    mention_bonus: 10
+    question_bonus: 5
+    spam_penalty: -20
+    min_score_threshold: 5
+
+# Output / Event Bus (Phase 1: stdout, Phase 6+: WebSocket for VTube Studio)
+output:
+  backend: "stdout"        # stdout | websocket | both
+  websocket:
+    host: "0.0.0.0"
+    port: 8765
+    path: "/vtuber/events"
+  # Event types emitted
+  events:
+    - "speech_start"       # { text, emotion, timings[] }
+    - "speech_chunk"       # { audio_chunk, text_segment, timing }
+    - "speech_end"         # { full_text, total_duration }
+    - "emotion_change"     # { emotion, intensity }
+    - "idle_monologue"     # { text, emotion, trigger }
+
+# Proactive/Autonomous Behavior (Phase 5+)
+autonomy:
+  enabled: false           # Enable in Phase 5
+  idle_timeout_seconds: 30 # Silence before proactive monologue
+  monologue_chance: 0.3    # Probability to speak when idle
+  triggers:
+    - "chat_silence"
+    - "topic_shift"
+    - "memory_recall"
+    - "scheduled"
+
+# Logging
+logging:
+  level: "INFO"            # DEBUG | INFO | WARNING | ERROR
+  format: "json"           # json | text
+  file: "logs/vtuber.log"
